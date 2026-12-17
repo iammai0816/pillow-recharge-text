@@ -1,0 +1,18 @@
+"""Write the pillow's midnight text to /output/entry.txt."""
+
+import os
+
+ENTRY = (
+    "Your phone, watch, and earbuds all recharge overnight. "
+    "I get flipped, punched, and drooled on."
+)
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
